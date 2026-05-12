@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compatibility Error</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top custom-nav">
+
+    <div class="container">
+
+      <a class="navbar-brand glitch"
+         data-text="COMPATIBILITY ERROR"
+         href="#">
+
+         COMPATIBILITY ERROR
+
+      </a>
+
+      <button class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navMenu">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#plot">
+              Plot
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#characters">
+              Characters
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+
+    <div class="mouse-glow"></div>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-content">
+          <h1 class="hero-title glitch"
+              data-text="COMPATIBILITY ERROR">
+              COMPATIBILITY ERROR
+          </h1>
+
+          <p class="hero-sub">
+            A psychological neon visual novel.
+          </p>
+
+          <div class="rotate-box">
+
+            <div class="rotate-text">
+
+              <span>ANDROID ROBOTS</span>
+              <span>DIGITAL ANGELS</span>
+              <span>MEMORY CORRUPTION</span>
+
+            </div>
+
+          </div>
+
+          <button class="hero-btn">
+            ENTER SYSTEM
+          </button>
+
+        </div>
+
+        <div class="col-lg-6 text-center">
+
+          <img
+            src=""
+            class="hero-img"
+            id="floatingImage"
+          >
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="plot">
+
+    <div class="container">
+
+      <h2 class="section-title glitch"
+          data-text="PLOT.LOG">
+
+          PLOT.LOG
+
+      </h2>
+
+      <div class="plot-box">
+
+        In a city drowned beneath endless neon lights,
+        forgotten memories begin leaking into reality.
+
+        Strange broadcasts infect the minds of people
+        connected to the network.
+
+        You play as a girl trapped between digital hallucinations,
+        corrupted idols, and a system that watches everything.
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="characters">
+
+    <div class="container">
+
+      <h2 class="section-title glitch"
+          data-text="CHARACTERS">
+
+          CHARACTERS
+
+      </h2>
+
+      <div id="charCarousel"
+           class="carousel slide"
+           data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+
+            <img src="char1.png"
+                 class="d-block w-100">
+
+            <div class="carousel-caption">
+
+              <h5>MEGUMI</h5>
+
+              <p>
+                The smiling parasite hidden behind the screen.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="carousel-item">
+
+            <img src="char2.png"
+                 class="d-block w-100">
+
+            <div class="carousel-caption">
+
+              <h5>ANDROID MEGUMI</h5>
+
+              <p>
+                A broken idol searching for forgotten memories.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="carousel-item">
+
+            <img src="char3.png"
+                 class="d-block w-100">
+
+            <div class="carousel-caption">
+
+              <h5>REN</h5>
+
+              <p>
+                The only one who remembers the original world.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#charCarousel"
+                data-bs-slide="prev">
+
+          <span class="carousel-control-prev-icon"></span>
+
+        </button>
+
+        <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#charCarousel"
+                data-bs-slide="next">
+
+          <span class="carousel-control-next-icon"></span>
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer>
+
+    Compatibility Error © 2026
+
+  </footer>
+
+  <script>
+    var glow = document.querySelector(".mouse-glow");
+
+    document.addEventListener("mousemove", function(e) {
+
+      glow.style.left = e.clientX + "px";
+      glow.style.top = e.clientY + "px";
+
+    });
+
+    var image = document.getElementById("floatingImage");
+
+    document.addEventListener("mousemove", function(e) {
+
+      let x = (window.innerWidth / 2 - e.pageX) / 40;
+      let y = (window.innerHeight / 2 - e.pageY) / 40;
+
+      image.style.transform =
+        `translate(${x}px, ${y}px)`;
+
+    });
+
+    var glitchTexts =
+      document.querySelectorAll(".glitch");
+
+    setInterval(() => {
+
+      glitchTexts.forEach(function(text) {
+
+        text.style.transform =
+          `translate(${Math.random()*4-2}px,
+                     ${Math.random()*4-2}px)`;
+
+        setTimeout(function() {
+
+          text.style.transform =
+            "translate(0px,0px)";
+
+        }, 100);
+
+      });
+
+    }, 3000);
+
+    var heroBtn =
+      document.querySelector(".hero-btn");
+
+    heroBtn.addEventListener("click", function() {
+
+      alert("SYSTEM CONNECTED.");
+
+    });
+
+  </script>
+
+</body>
+</html>
